@@ -13,3 +13,6 @@ Das Spiel läuft auch in der Social-Reward-App (Spieleplattform mit der virtuell
 - Wird das Spiel direkt geöffnet, ist die Plattform aus und alles läuft wie bisher.
 - In der Plattform meldet das Spiel Siege (`fight_win`), Level-Aufstiege (`level_up`), Erfolge (`achievement`), Turniersiege (`tournament_win`) und Aufstiege (`promotion`). Wie viele SRC es dafür gibt, legt der Server fest (Admin → Spiele → Belohnungsregeln).
 - Die Zahl der Siege geht an die Rangliste der Plattform.
+
+## Quellcode
+`index.html` wird aus den Modulen in `quellcode/` zusammengesetzt: `bash quellcode/build.sh`. Die Licht-Engine liegt in `quellcode/03b_gfx.js`.
